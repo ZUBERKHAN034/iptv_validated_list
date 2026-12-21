@@ -11,6 +11,8 @@ http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
 #EXTINF:-1 tvg-id="TVOstfold.no@SD" tvg-logo="https://i.ibb.co/HHxGQGD/TVO-kanalbanner-page-0002-1-removebg-preview-300x94.png" group-title="General",TV Østfold (1080p)
 https://streamnorge.com:8088/hls/tvo.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.no@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Kids",Nickelodeon (720p)
+http://edge02.cdn.omxx.net/live/no/no/nickelodeon/nickelodeon_hd/index.m3u8
 #EXTINF:-1 tvg-id="FEM.no@SD" tvg-logo="https://i.imgur.com/8WHxcei.png" group-title="Lifestyle",FEM (1080p)
 http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
 #EXTINF:-1 tvg-id="TVNorge.no@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TVNorge_Logo_2024.svg/960px-TVNorge_Logo_2024.svg.png" group-title="Undefined",TVNorge (1080p)
